@@ -1,0 +1,2 @@
+Welcome to the Dumble-Nine wiki!
+Dumble Nine will not steal user privacy, nor will it make a profit. This app is an entertainment app I personally made. The image source network, my email ：f7Jsdj1b3jdsf@gmail.com
